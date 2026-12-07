@@ -1,5 +1,11 @@
 # Pipsocket MCP server
 
+> **Pipsocket has rebranded to [Brokersocket](https://brokersocket.com).**
+> This repository is deprecated and no longer maintained. Please use the new Brokersocket MCP server (`https://mcp.brokersocket.com`) and repository instead:
+> - New MCP repository: https://github.com/brokersocket/brokersocket-mcp
+> - Website: https://brokersocket.com
+> - MCP docs: https://docs.brokersocket.com/mcp
+
 Connect AI apps to MetaTrader 5 accounts hosted by Pipsocket. Read and trade your accounts, and set up
 TradingView alert hooks, from Claude, ChatGPT, Claude Code, Cursor or any other app that speaks the Model
 Context Protocol (MCP).
